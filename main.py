@@ -1,3 +1,5 @@
+"""Write the Bitcoin Friday call to entry.txt."""
+
 import os
 
 # Spot was about $46,947 on 2026-12-14, down sharply on the month.
